@@ -30,7 +30,7 @@ Assuming that your device now has access to correct release channel:
 * Go to Android Applications and set 'Android applications on Chrome Devices to Allow'
 
 ## VPN Access
-ChromeOS splits the networks between Android Applications and Chrome Applications. The native chrome VPN doesn't work with authd so you will need to install the openvpn client for android.
+ChromeOS splits the networks between Android Applications and Chrome Applications. The native chrome VPN doesn't work with authd so you will need to install the [openvpn client](https://play.google.com/store/apps/details?id=net.openvpn.openvpn) for android.
 
 To do this you need to authorise the app though the admin console and then you can force install it on devices in your organisation.
 
