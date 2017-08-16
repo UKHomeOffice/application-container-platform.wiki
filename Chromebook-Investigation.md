@@ -64,3 +64,7 @@ curl -LO https://download.docker.com/linux/static/stable/x86_64/docker-17.06.0-c
 tar -xzvf docker-17.06.0-ce.tgz && \
 mv docker/docker /data/data/com.termux/files/usr/bin/
 ```
+I did try and have docker-machine provision you a host on the Chromebook. Unfortunately android does ipv6 local dns by defeault and this can't be overridden in termux which prevents interaction with aws or google cloud api.
+
+## Google Cloud Shell
+Google Cloud offers a shell that can be used as a remote workspace, it comes pre-installed with Docker, kubectl, gpg, git etc. It has a unique shell per IAM user and persists your home directory, files can be downloaded and uploaded easily from your chromebook. So I think this is a good alternative to a lot of the termux stuff unless you need vpn and is probably the easiest way to quickly get a usable docker client. 
